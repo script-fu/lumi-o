@@ -4,7 +4,7 @@ type: docs
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 url: "hub/about/lumi-o"
 ---
 
@@ -41,7 +41,7 @@ Lumi łączy system kolorów oparty na pigmentach z responsywnym, nieniszczącym
 ## Granice
 
 - **Skupione, nie wyczerpujące**: Lumi nie jest przeznaczone do projektowania stron, DTP ani każdej niszy, którą próbuje objąć szeroki edytor taki jak GIMP.
-- **Tylko Linux**: Lumi jest rozwijane na Debianie z Cinnamon (X11). GNOME na Waylandzie zostało sprawdzone pod kątem ogólnego wyglądu aplikacji i renderowania OpenGL. Windows i macOS nie są obsługiwane.
+- **Tylko Linux**: Lumi jest rozwijane na Debianie z Cinnamon (X11), a cała aplikacja, łącznie z renderowaniem, jest testowana zarówno na X11, jak i w GNOME na Waylandzie. Windows i macOS nie są obsługiwane.
 
 ## Podziękowania
 

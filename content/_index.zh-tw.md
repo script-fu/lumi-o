@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Lumi-o 基於 GIMP 的核心架構建構，由藝術家設計和完善。其工�
 
 延遲載入讓 Lumi 以更少的 RAM 開啟大型、複雜的專案。當圖層群組處於摺疊狀態時，Lumi 會載入其儲存的合成影像，而其中的圖層、遮色片和巢狀群組在群組再次展開之前仍維持為輕量的預留位置。
 
-Lumi-o 的開發環境是 Debian 13，桌面為 X11 上的 Cinnamon。Wayland 上的 GNOME 則另做過測試，範圍是應用程式的整體外觀，以及 OpenGL 渲染。如果您是從 Windows 轉換而來，安裝 Debian 是第一步。請參閱[如何安裝 Linux](/hub/install-linux/)。
+Lumi-o 的開發環境是 Debian 13，桌面為 X11 上的 Cinnamon；包括渲染在內的整個應用程式，都在 X11 與 Wayland 上的 GNOME 兩種環境中測試。如果您是從 Windows 轉換而來，安裝 Debian 是第一步。請參閱[如何安裝 Linux](/hub/install-linux/)。
 
 {{< cards >}}
   {{< card link="hub/about/" title="關於" icon="information-circle" >}}

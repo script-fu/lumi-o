@@ -3,7 +3,7 @@ title: "Lukisan Digital Sumber Terbuka untuk Linux"
 toc: false
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 translation_lock: true
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
@@ -18,7 +18,7 @@ Goresan kuas dapat menerima tekstur permukaan berupa butiran dan gigi, termasuk 
 
 Pemuatan tertunda memungkinkan Lumi membuka proyek besar dan kompleks dengan jauh lebih sedikit RAM. Saat grup diciutkan, Lumi memuat gambar komposit tersimpan, sementara lapisan, mask, dan grup bersarangnya tetap menjadi placeholder ringan hingga diperluas.
 
-Lumi-o dikembangkan di Debian 13 dengan Cinnamon pada X11. GNOME di Wayland telah diuji untuk tampilan umum aplikasi dan untuk rendering OpenGL. Jika Anda berasal dari Windows, menginstal Debian adalah langkah pertama. Lihat [Cara Menginstal Linux](/hub/install-linux/).
+Lumi-o dikembangkan di Debian 13 dengan Cinnamon pada X11, dan seluruh aplikasi, termasuk rendering-nya, diuji di X11 maupun GNOME di Wayland. Jika Anda berasal dari Windows, menginstal Debian adalah langkah pertama. Lihat [Cara Menginstal Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Tentang" icon="information-circle" >}}

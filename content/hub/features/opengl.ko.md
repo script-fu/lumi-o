@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ OpenGL은 그래픽 하드웨어가 실행할 수 있고, 이미지가 캔버스
 
 ## X11의 Cinnamon과 Wayland의 GNOME
 
-Lumi는 Debian에서 Cinnamon과 X11로 개발됩니다. 그것이 여전히 개발 환경입니다. Wayland의 GNOME에서는 애플리케이션의 전반적인 모습과 이 OpenGL 렌더링을 확인했습니다. 그곳에서도 캔버스 이동은 부드럽습니다.
+Lumi는 Debian에서 Cinnamon과 X11로 개발됩니다. 그것이 여전히 개발 환경입니다. 애플리케이션의 다른 부분과 마찬가지로, 이 OpenGL 렌더링도 X11과 Wayland의 GNOME 양쪽에서 테스트합니다. 그곳에서도 캔버스 이동은 부드럽습니다.

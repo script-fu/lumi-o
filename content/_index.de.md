@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Pinselstriche können eine Oberflächentextur aus Körnung und Griffigkeit anneh
 
 Verzögertes Laden ermöglicht es Lumi, große, komplexe Projekte mit deutlich weniger RAM zu öffnen. Wenn eine Gruppe eingeklappt ist, lädt Lumi ihr gespeichertes Gesamtbild, während Ebenen, Masken und verschachtelte Gruppen leichte Platzhalter bleiben, bis die Gruppe wieder aufgeklappt wird.
 
-Lumi-o wird auf Debian 13 mit Cinnamon unter X11 entwickelt. GNOME unter Wayland wurde auf das allgemeine Erscheinungsbild der Anwendung und auf das OpenGL-Rendering hin getestet. Wenn Sie von Windows kommen, ist die Installation von Debian der erste Schritt. Siehe [So installieren Sie Linux](/hub/install-linux/).
+Lumi-o wird auf Debian 13 mit Cinnamon unter X11 entwickelt; die gesamte Anwendung samt Rendering wird sowohl unter X11 als auch in GNOME unter Wayland getestet. Wenn Sie von Windows kommen, ist die Installation von Debian der erste Schritt. Siehe [So installieren Sie Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Über Lumi-o" icon="information-circle" >}}

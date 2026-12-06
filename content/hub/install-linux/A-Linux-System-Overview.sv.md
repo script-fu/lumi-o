@@ -4,12 +4,12 @@ type: docs
 url: "hub/install-linux/A-Linux-System-Overview"
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: a38745c31470f2662ed8b220af2cc2065e981b8c1435fce2efae41886a2a7996
+translation_source_sha256: 7f5444471f560a519d25add4212329b3f65dc97e0f187d07141698212cb974dd
 ---
 
 Linux är ett kraftfullt och mångsidigt operativsystem med en stor utvecklargemenskap. I grunden består ett Linux-system av flera viktiga komponenter som samverkar för en smidig användarupplevelse. Den här översikten beskriver de väsentliga delarna: kärnan, distributionen, pakethanteraren, display manager, skrivbordsmiljö och display server (X11 eller Wayland).
 
-Lumi utvecklas och testas på Debian med Cinnamon (X11). Det förblir utvecklingsmiljön. GNOME på Wayland har testats vid sidan av den, för programmets allmänna utseende och för OpenGL-rendering.
+Lumi utvecklas och testas på Debian med Cinnamon (X11). Det förblir utvecklingsmiljön. Hela programmet, inklusive renderingen, testas både på X11 och i GNOME på Wayland.
 
 **Vanliga standardval i Linux-distributioner**
 

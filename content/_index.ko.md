@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ GIMP의 핵심 아키텍처 위에 구축된 Lumi-o는 아티스트가 설계하
 
 지연 로딩을 통해 Lumi는 훨씬 적은 RAM으로 크고 복잡한 프로젝트를 열 수 있습니다. 그룹이 접혀 있을 때 Lumi는 저장된 합성 이미지를 불러오고, 레이어, 마스크, 중첩된 그룹은 그룹이 다시 펼쳐질 때까지 가벼운 자리 표시자로 남습니다.
 
-Lumi-o는 X11 위의 Cinnamon과 함께 Debian 13에서 개발됩니다. Wayland 위의 GNOME에서는 애플리케이션의 전반적인 모습과 OpenGL 렌더링을 확인했습니다. Windows에서 넘어온다면 Debian 설치가 첫 번째 단계입니다. [리눅스를 설치하는 방법](/hub/install-linux/)을 참조하세요.
+Lumi-o는 X11 위의 Cinnamon과 함께 Debian 13에서 개발되며, 렌더링을 포함한 애플리케이션 전체를 X11과 Wayland 위의 GNOME 양쪽에서 테스트합니다. Windows에서 넘어온다면 Debian 설치가 첫 번째 단계입니다. [리눅스를 설치하는 방법](/hub/install-linux/)을 참조하세요.
 
 {{< cards >}}
   {{< card link="hub/about/" title="소개" icon="information-circle" >}}

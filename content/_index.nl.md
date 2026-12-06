@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Penseelstreken kunnen een oppervlaktetextuur aannemen, met de korrel en de tand 
 
 Uitgesteld laden stelt Lumi in staat grote, complexe projecten te openen met veel minder RAM. Wanneer een groep is ingeklapt, laadt Lumi de opgeslagen samengestelde afbeelding, terwijl lagen, maskers en geneste groepen lichte placeholders blijven totdat de groep weer wordt uitgeklapt.
 
-Lumi-o wordt ontwikkeld op Debian 13 met Cinnamon op X11. GNOME op Wayland is getest op het algemene uiterlijk van de toepassing en op OpenGL-weergave. Als u van Windows komt, is het installeren van Debian de eerste stap. Zie [Hoe Linux te installeren](/hub/install-linux/).
+Lumi-o wordt ontwikkeld op Debian 13 met Cinnamon op X11, en de hele toepassing, inclusief de weergave, wordt getest op zowel X11 als GNOME op Wayland. Als u van Windows komt, is het installeren van Debian de eerste stap. Zie [Hoe Linux te installeren](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Over Lumi-o" icon="information-circle" >}}

@@ -2,14 +2,14 @@
 title: "نظرة عامة على نظام Linux"
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: a38745c31470f2662ed8b220af2cc2065e981b8c1435fce2efae41886a2a7996
+translation_source_sha256: 7f5444471f560a519d25add4212329b3f65dc97e0f187d07141698212cb974dd
 url: "hub/install-linux/A-Linux-System-Overview"
 translation_lock: true
 ---
 
 Linux نظام تشغيل قوي ومتعدد الاستخدامات، مدعوم بمجتمع واسع من المطورين. يتكوّن نظام Linux أساسًا من عدة مكوّنات رئيسية تعمل معًا لتوفير تجربة مستخدم سلسة. تقدّم هذه النظرة العامة الأجزاء الأساسية لنظام Linux: النواة، التوزيعة، مدير الحزم، مدير العرض، بيئة سطح المكتب، وخادم العرض (X11 أو Wayland).
 
-يُطوَّر Lumi ويُختبَر على Debian مع Cinnamon (X11). تبقى هذه بيئة التطوير. جرى اختبار GNOME على Wayland إلى جانبها للمظهر العام ولعرض OpenGL.
+يُطوَّر Lumi ويُختبَر على Debian مع Cinnamon (X11). تبقى هذه بيئة التطوير. يُختبَر التطبيق بأكمله، بما في ذلك العرض، على كلٍّ من X11 وGNOME على Wayland.
 
 **الإعدادات الافتراضية الشائعة لتوزيعات Linux**
 

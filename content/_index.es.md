@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Los trazos de pincel pueden tomar una textura de superficie, con el grano y el d
 
 La carga diferida permite a Lumi abrir proyectos grandes y complejos utilizando mucha menos RAM. Cuando un grupo está contraído, Lumi carga la imagen compuesta guardada, mientras que sus capas, máscaras y grupos anidados permanecen como marcadores de posición ligeros hasta que el grupo se expande de nuevo.
 
-Lumi-o se desarrolla en Debian 13 con Cinnamon sobre X11. GNOME en Wayland se ha probado en cuanto al aspecto general de la aplicación y al renderizado OpenGL. Si viene de Windows, instalar Debian es el primer paso. Consulte [Cómo instalar Linux](/hub/install-linux/).
+Lumi-o se desarrolla en Debian 13 con Cinnamon sobre X11, y toda la aplicación, incluido su renderizado, se prueba tanto en X11 como en GNOME en Wayland. Si viene de Windows, instalar Debian es el primer paso. Consulte [Cómo instalar Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Acerca de" icon="information-circle" >}}

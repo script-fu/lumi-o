@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Lumi-o สร้างขึ้นบนสถาปัตยกรรมหล�
 
 การโหลดแบบ Lazy Loading ช่วยให้ Lumi เปิดโปรเจ็กต์ขนาดใหญ่และซับซ้อนได้โดยใช้ RAM น้อยกว่ามาก เมื่อกลุ่มถูกยุบ Lumi จะโหลดภาพคอมโพสิตที่บันทึกไว้ ในขณะที่เลเยอร์ มาสก์ และกลุ่มย่อยยังคงเป็นตัวแทนที่ใช้ทรัพยากรน้อย จนกว่าจะขยายกลุ่มนั้นอีกครั้ง
 
-Lumi-o พัฒนาบน Debian 13 ด้วย Cinnamon บน X11 ทดสอบ GNOME บน Wayland แล้วทั้งรูปลักษณ์โดยรวมของโปรแกรมและการเรนเดอร์ OpenGL หากคุณมาจาก Windows การติดตั้ง Debian คือขั้นตอนแรก ดู [วิธีการติดตั้งลินุกซ์](/hub/install-linux/)
+Lumi-o พัฒนาบน Debian 13 ด้วย Cinnamon บน X11 และทดสอบทั้งโปรแกรม รวมถึงการเรนเดอร์ ทั้งบน X11 และ GNOME บน Wayland หากคุณมาจาก Windows การติดตั้ง Debian คือขั้นตอนแรก ดู [วิธีการติดตั้งลินุกซ์](/hub/install-linux/)
 
 {{< cards >}}
   {{< card link="hub/about/" title="เกี่ยวกับ" icon="information-circle" >}}

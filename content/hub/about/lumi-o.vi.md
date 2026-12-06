@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 Lumi là ứng dụng nhanh, hiệu quả, chỉ dành cho Linux để tạo ảnh raster, được phát triển công khai. Quyết định thiết kế, tài liệu kiến trúc và lịch sử phát triển đều công khai để người dùng hiểu cách nó tiến hóa.
 
@@ -40,7 +40,7 @@ Lumi kết hợp hệ thống màu dựa trên sắc tố với quy trình làm 
 ## Ranh giới
 
 - **Tập trung, không bao quát**: Lumi không nhắm tới thiết kế web, xuất bản desktop hay mọi ngách mà một trình biên tập rộng như GIMP cố gắng phủ.
-- **Chỉ Linux**: Lumi được phát triển trên Debian với Cinnamon (X11). GNOME trên Wayland đã được thử cho diện mạo chung của ứng dụng và cho kết xuất OpenGL. Windows và macOS không được hỗ trợ.
+- **Chỉ Linux**: Lumi được phát triển trên Debian với Cinnamon (X11), và toàn bộ ứng dụng, kể cả phần kết xuất, được kiểm thử trên cả X11 lẫn GNOME trên Wayland. Windows và macOS không được hỗ trợ.
 
 ## Lời cảm ơn
 

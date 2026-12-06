@@ -4,12 +4,12 @@ type: docs
 url: "hub/install-linux/A-Linux-System-Overview"
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: a38745c31470f2662ed8b220af2cc2065e981b8c1435fce2efae41886a2a7996
+translation_source_sha256: 7f5444471f560a519d25add4212329b3f65dc97e0f187d07141698212cb974dd
 ---
 
 Linux es un sistema operativo potente y versátil, con una amplia comunidad de desarrolladores. En esencia, un sistema Linux consta de varios componentes clave que trabajan juntos para ofrecer una experiencia de usuario fluida. Esta visión general describe las partes esenciales de un sistema Linux: el kernel, la distribución, el gestor de paquetes, el gestor de pantalla, el entorno de escritorio y el servidor gráfico (X11 o Wayland).
 
-Lumi se desarrolla y se prueba en Debian con Cinnamon (X11). Ese sigue siendo el entorno de desarrollo. GNOME en Wayland se ha probado junto a esa configuración, en cuanto al aspecto general de la aplicación y al renderizado OpenGL.
+Lumi se desarrolla y se prueba en Debian con Cinnamon (X11). Ese sigue siendo el entorno de desarrollo. Toda la aplicación, incluido su renderizado, se prueba tanto en X11 como en GNOME en Wayland.
 
 **Valores predeterminados habituales en las distribuciones Linux actuales**
 

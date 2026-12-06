@@ -2,7 +2,7 @@
 title: "Menginstal Debian"
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: 8bb28847862b62480973378e3cc7d68fd97dd49b9405c0eeeaa6175ae67439fc
+translation_source_sha256: c12f6a8c19258cf7743ecb888536f3e52a045a3112455004726970b24a0a087e
 url: "hub/install-linux/Installing-Debian"
 translation_lock: true
 ---
@@ -11,7 +11,7 @@ Dokumen ini menguraikan proses yang digunakan untuk menginstal Debian Stable seb
 
 Debian Stable dipilih karena Lumi bertujuan untuk dibangun secara andal di platform jangka panjang yang dapat diprediksi. Pengembangan GIMP menargetkan Debian Testing, sehingga Debian Stable menjadi basis sistem yang selaras.
 
-Lumi dikembangkan dan diuji di Debian dengan Cinnamon (X11). Itu tetap lingkungan pengembangan, dan pengaturan yang diikuti panduan ini. Cinnamon menyediakan alur kerja desktop yang familiar seperti Windows, dan X11 memberikan lingkungan paling stabil untuk pengembangan Lumi. GNOME di Wayland telah diuji di samping pengaturan itu, untuk tampilan umum aplikasi dan untuk rendering OpenGL.
+Lumi dikembangkan dan diuji di Debian dengan Cinnamon (X11). Itu tetap lingkungan pengembangan, dan pengaturan yang diikuti panduan ini. Cinnamon menyediakan alur kerja desktop yang familiar seperti Windows, dan X11 memberikan lingkungan paling stabil untuk pengembangan Lumi. Seluruh aplikasi, termasuk rendering-nya, diuji di X11 maupun GNOME di Wayland.
 
 Jika Anda beralih dari Windows, perubahan konseptual utamanya adalah sebagian besar instalasi dan konfigurasi perangkat lunak dilakukan melalui manajer paket dan perintah terminal sederhana, bukan melalui installer yang dapat diunduh.
 

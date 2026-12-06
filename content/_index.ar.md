@@ -5,7 +5,7 @@ type: docs
 url: ""
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -19,7 +19,7 @@ translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01
 
 يتيح التحميل عند الحاجة لـ Lumi فتح مشاريع كبيرة ومعقدة باستخدام ذاكرة (RAM) أقل بكثير. عند طي مجموعة، يحمّل Lumi صورتها المركبة المحفوظة بينما تبقى طبقاتها وأقنعتها ومجموعاتها المتداخلة عناصر نائبة خفيفة حتى توسّعها.
 
-يُطوَّر Lumi-o على Debian 13 مع Cinnamon على X11. جرى اختبار GNOME على Wayland للمظهر العام للتطبيق ولعرض OpenGL. إذا كنت قادماً من Windows، فتثبيت Debian هو الخطوة الأولى. راجع [كيفية تثبيت Linux](/hub/install-linux/).
+يُطوَّر Lumi-o على Debian 13 مع Cinnamon على X11، ويُختبَر التطبيق بأكمله، بما في ذلك العرض، على كلٍّ من X11 وGNOME على Wayland. إذا كنت قادماً من Windows، فتثبيت Debian هو الخطوة الأولى. راجع [كيفية تثبيت Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="حول" icon="information-circle" >}}

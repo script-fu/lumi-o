@@ -3,7 +3,7 @@ title: "Pintura digital de código aberto para Linux"
 toc: false
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 translation_lock: true
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
@@ -18,7 +18,7 @@ Os traços de pincel podem receber uma textura de superfície com grão e dente,
 
 O carregamento diferido permite que o Lumi abra projectos grandes e complexos usando muito menos RAM. Quando um grupo está recolhido, o Lumi carrega a imagem composta guardada, enquanto as suas camadas, máscaras e grupos aninhados permanecem como marcadores de posição leves até serem expandidos.
 
-O Lumi-o é desenvolvido no Debian 13 com o Cinnamon em X11. O GNOME em Wayland foi testado quanto ao aspecto geral da aplicação e à renderização OpenGL. Se vem do Windows, instalar o Debian é o primeiro passo. Consulte [Como instalar Linux](/hub/install-linux/).
+O Lumi-o é desenvolvido no Debian 13 com o Cinnamon em X11, e toda a aplicação, incluindo a renderização, é testada tanto em X11 como no GNOME em Wayland. Se vem do Windows, instalar o Debian é o primeiro passo. Consulte [Como instalar Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Sobre" icon="information-circle" >}}

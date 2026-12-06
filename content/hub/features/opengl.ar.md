@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ translation_lock: true
 
 ## Cinnamon على X11 وGNOME على Wayland
 
-يُطوَّر Lumi على Debian مع Cinnamon وX11. تبقى هذه بيئة التطوير. جرى اختبار GNOME على Wayland للمظهر العام للتطبيق ولهذا العرض عبر OpenGL. التنقل في اللوحة سلس هناك أيضاً.
+يُطوَّر Lumi على Debian مع Cinnamon وX11. تبقى هذه بيئة التطوير. يُختبَر هذا العرض عبر OpenGL، كسائر التطبيق، على كلٍّ من X11 وGNOME على Wayland. التنقل في اللوحة سلس هناك أيضاً.

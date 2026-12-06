@@ -6,9 +6,9 @@ url: "hub/install-linux/Installing-Debian"
 
 This document outlines the process used to install Debian Stable as the Lumi-o development operating system. It may be useful for others setting up a similar environment.
 
-Debian Stable was selected because Lumi aims to build reliably on a predictable long-term platform. GIMP development targets Debian Testing, making Debian Stable a closely aligned base system.
+Debian Stable was selected because Lumi aims to build reliably on a predictable long-term platform. GIMP development also takes Debian Stable as its baseline.
 
-Lumi is developed and tested on Debian with Cinnamon (X11). That remains the development environment, and the setup this guide follows. Cinnamon provides a familiar Windows-like desktop workflow, and X11 has provided the most stable environment for Lumi development. GNOME on Wayland has been tested alongside that setup, for the general appearance of the application and for OpenGL rendering.
+Lumi is developed on Debian with Cinnamon (X11), the setup this guide follows. Cinnamon provides a familiar Windows-like desktop workflow, and X11 has provided the most stable environment for Lumi development. Its windows, its OpenGL canvas, and its rendering are tested on both X11 and GNOME on Wayland.
 
 If you are coming from Windows, the main conceptual change is that most software installation and configuration happens through package managers and simple terminal commands rather than downloadable installers.
 
@@ -58,18 +58,10 @@ Assuming a target partition and swap space already exist:
 3. Select the USB device.
 4. Choose a non-graphical installer.
 5. Leave the root password blank when prompted so the installer grants sudo access to your user account.
-6. Partition manually:
-
-   - Filesystem: ext4 (journaling)
-   - Swap: existing swap partition
-   - Mount point: `/`
-   - Label: `linux`
-   - Hostname: system name shown as `user@hostname`
-   - User account: your full name
-   - Username: terminal login name
-
-7. Debian installer provides a desktop environment choice at this stage; select **Cinnamon** for the Lumi-recommended setup.
-8. Complete installation and reboot into Debian Stable.
+6. Enter the hostname (shown as `user@hostname`), your full name, and the username for terminal login.
+7. Partition manually: ext4 (journaling), the existing swap partition, mount point `/`, label `linux`.
+8. Debian installer provides a desktop environment choice at this stage; select **Cinnamon** for the Lumi-recommended setup.
+9. Complete installation and reboot into Debian Stable.
 
 ## System Setup
 
@@ -99,14 +91,14 @@ Configure terminal preferences:
 1. Menu → Terminal → Edit → Preferences
 2. Text → Initial size: `140 columns`, `40 rows`
 3. Text → Custom font: `Monospace 10`
-4. Colours → Built-in schemes → Solarized Dark
+4. Colors → Built-in schemes → Solarized Dark
 
 ### Alt Key for Tool Resizing
 
 If `Alt` + Right Click Drag does not resize brushes in Lumi, the desktop is using Alt for window management.
 
 1. Search the system menu for **Windows**.
-2. Windows → Behaviour → Special key to move and resize windows → **Disabled**
+2. Windows → Behavior → Special key to move and resize windows → **Disabled**
 
 After this change, `Alt` + Right Click Drag should work in Lumi for tool resizing.
 
@@ -143,12 +135,13 @@ git config --global --edit
 Restore repository access to GitLab or GitHub:
 
 1. Change the permissions on the SSH key file: `chmod 600 ~/.ssh/id_rsa`
-2. Add the user to the new Git install: `ssh-add ~/.ssh/id_rsa`
+2. Give the key to the SSH agent: `ssh-add ~/.ssh/id_rsa`
 3. Test the connection: `ssh -T git@ssh.gitlab.gnome.org` or `ssh -T git@github.com`
 
-For each repository, fetch the origins and reset the local branch to match:
+For each repository, fetch the origin and reset the local branch to match. `git clean -df` deletes files Git does not track; leave it out if the backup holds work that is not committed:
 
 ```bash
+git fetch remote-name
 git reset --hard remote-name/branch-name
 git clean -df
 ```

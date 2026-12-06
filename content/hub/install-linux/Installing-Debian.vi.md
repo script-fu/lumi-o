@@ -2,7 +2,7 @@
 title: "Cài đặt Debian"
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: 8bb28847862b62480973378e3cc7d68fd97dd49b9405c0eeeaa6175ae67439fc
+translation_source_sha256: c12f6a8c19258cf7743ecb888536f3e52a045a3112455004726970b24a0a087e
 url: "hub/install-linux/Installing-Debian"
 translation_lock: true
 ---
@@ -10,7 +10,7 @@ Tài liệu này phác thảo quy trình được sử dụng để cài đặt 
 
 Debian Stable được chọn vì Lumi hướng tới biên dịch đáng tin cậy trên nền tảng dài hạn, có thể dự đoán. Phát triển GIMP nhắm tới Debian Testing, nên Debian Stable là hệ nền gần nhất.
 
-Lumi được phát triển và thử trên Debian với Cinnamon (X11). Đó vẫn là môi trường phát triển và là thiết lập mà hướng dẫn này đi theo. Cinnamon mang lại quy trình desktop quen thuộc giống Windows, và X11 là môi trường ổn định nhất cho việc phát triển Lumi. GNOME trên Wayland đã được thử song song với thiết lập đó, cho diện mạo và kết xuất OpenGL.
+Lumi được phát triển và thử trên Debian với Cinnamon (X11). Đó vẫn là môi trường phát triển và là thiết lập mà hướng dẫn này đi theo. Cinnamon mang lại quy trình desktop quen thuộc giống Windows, và X11 là môi trường ổn định nhất cho việc phát triển Lumi. Toàn bộ ứng dụng, kể cả phần kết xuất, được kiểm thử trên cả X11 lẫn GNOME trên Wayland.
 
 Nếu bạn đến từ Windows, thay đổi khái niệm chính là hầu hết việc cài đặt và cấu hình phần mềm diễn ra thông qua trình quản lý gói và các lệnh đầu cuối đơn giản thay vì trình cài đặt có thể tải xuống.
 

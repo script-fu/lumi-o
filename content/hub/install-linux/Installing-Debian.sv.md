@@ -4,14 +4,14 @@ type: docs
 url: "hub/install-linux/Installing-Debian"
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 8bb28847862b62480973378e3cc7d68fd97dd49b9405c0eeeaa6175ae67439fc
+translation_source_sha256: c12f6a8c19258cf7743ecb888536f3e52a045a3112455004726970b24a0a087e
 ---
 
 Det här dokumentet beskriver processen för att installera Debian Stable som utvecklingsoperativsystem för Lumi-o. Det kan vara användbart för andra som sätter upp en liknande miljö.
 
 Debian Stable valdes eftersom Lumi ska byggas tillförlitligt på en förutsägbar plattform på lång sikt. GIMP-utvecklingen riktar sig mot Debian Testing, vilket gör Debian Stable till ett nära anpassat bassystem.
 
-Lumi utvecklas och testas på Debian med Cinnamon (X11). Det förblir utvecklingsmiljön, och den uppsättning den här guiden följer. Cinnamon ger ett välbekant, Windows-liknande skrivbordsarbetsflöde, och X11 har varit den mest stabila miljön för Lumi-utveckling. GNOME på Wayland har testats vid sidan av den uppsättningen, för programmets allmänna utseende och för OpenGL-rendering.
+Lumi utvecklas och testas på Debian med Cinnamon (X11). Det förblir utvecklingsmiljön, och den uppsättning den här guiden följer. Cinnamon ger ett välbekant, Windows-liknande skrivbordsarbetsflöde, och X11 har varit den mest stabila miljön för Lumi-utveckling. Hela programmet, inklusive renderingen, testas både på X11 och i GNOME på Wayland.
 
 Om du kommer från Windows är den viktigaste konceptuella förändringen att de flesta programinstallationer och konfigurationer sker via pakethanterare och enkla terminalkommandon i stället för nedladdningsbara installationsprogram.
 

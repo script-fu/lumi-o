@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Pociągnięcia pędzla mogą przyjąć teksturę powierzchni ze ziarna i zęba, 
 
 Leniwe ładowanie pozwala Lumi otwierać duże, złożone projekty przy znacznie mniejszym zużyciu pamięci RAM. Gdy grupa jest zwinięta, Lumi ładuje zapisany obraz złożony, a jej warstwy, maski i zagnieżdżone grupy pozostają lekkimi obiektami zastępczymi, dopóki grupa nie zostanie rozwinięta.
 
-Lumi-o jest rozwijane na Debianie 13 z Cinnamon na X11. GNOME na Waylandzie zostało sprawdzone pod kątem ogólnego wyglądu aplikacji i renderowania OpenGL. Jeśli przechodzisz z systemu Windows, pierwszym krokiem jest instalacja Debiana. Zobacz [Jak zainstalować Linuksa](/hub/install-linux/).
+Lumi-o jest rozwijane na Debianie 13 z Cinnamon na X11, a cała aplikacja, łącznie z renderowaniem, jest testowana zarówno na X11, jak i w GNOME na Waylandzie. Jeśli przechodzisz z systemu Windows, pierwszym krokiem jest instalacja Debiana. Zobacz [Jak zainstalować Linuksa](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="O programie" icon="information-circle" >}}

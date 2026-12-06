@@ -4,12 +4,12 @@ type: docs
 url: "hub/install-linux/A-Linux-System-Overview"
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: a38745c31470f2662ed8b220af2cc2065e981b8c1435fce2efae41886a2a7996
+translation_source_sha256: 7f5444471f560a519d25add4212329b3f65dc97e0f187d07141698212cb974dd
 ---
 
 Linux 是功能强大、用途广泛的操作系统，拥有庞大的开发者社区。Linux 系统的核心由若干关键组件协同工作，以提供流畅的用户体验。本概述介绍 Linux 系统的基本组成部分，包括内核、发行版、包管理器、显示管理器、桌面环境和显示服务器（X11 或 Wayland）。
 
-Lumi 在 Debian 上、于 Cinnamon（X11）中开发并测试。那仍然是开发环境。Wayland 上的 GNOME 已与该环境一并测试，范围是应用程序的整体外观和 OpenGL 渲染。
+Lumi 在 Debian 上、于 Cinnamon（X11）中开发并测试。那仍然是开发环境。包括渲染在内的整个应用程序，都在 X11 和 Wayland 上的 GNOME 两种环境中测试。
 
 **常见 Linux 发行版的默认配置**
 

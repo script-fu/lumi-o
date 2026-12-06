@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 Lumi تطبيق سريع وفعّال، مخصّص لنظام Linux فقط، لإنشاء الصور النقطية، ويُطوَّر علناً. قرارات التصميم ووثائق الهندسة المعمارية وتاريخ التطوير متاحة للجميع حتى يفهم المستخدمون كيف يتطور.
 
@@ -40,7 +40,7 @@ Lumi تطبيق سريع وفعّال، مخصّص لنظام Linux فقط، ل�
 ## الحدود
 
 - **مركّز لا شامل**: Lumi لا يستهدف تصميم الويب أو النشر المكتبي ولا كل تخصّص يحاول محرّر عام مثل GIMP تغطيته.
-- **Linux فقط**: يُطوَّر Lumi على Debian مع Cinnamon (X11). جرى اختبار GNOME على Wayland للمظهر العام للتطبيق ولعرض OpenGL. Windows وmacOS غير مدعومين.
+- **Linux فقط**: يُطوَّر Lumi على Debian مع Cinnamon (X11)، ويُختبَر التطبيق بأكمله، بما في ذلك العرض، على كلٍّ من X11 وGNOME على Wayland. Windows وmacOS غير مدعومين.
 
 ## شكر وتقدير
 

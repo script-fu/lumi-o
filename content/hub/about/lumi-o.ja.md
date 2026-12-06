@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 
 Lumi は、オープンに開発されている Linux 専用のラスター画像制作アプリケーションです。高速で効率的に動作し、設計判断、アーキテクチャ文書、開発履歴はすべて公開されているため、ユーザーはその進化を追いながら理解できます。
@@ -41,7 +41,7 @@ Lumi は、顔料ベースのカラーシステムと、応答性の高い非破
 ## 境界
 
 - **焦点を絞る、網羅はしない**: Lumi は、Web デザイン、DTP、GIMP のような汎用エディターがカバーしようとするあらゆる分野を対象としていません。
-- **Linux のみ**: Lumi は Debian で、Cinnamon（X11）とともに開発されています。Wayland 上の GNOME では、アプリケーション全体の見た目と OpenGL による描画を確認しています。Windows と macOS には対応していません。
+- **Linux のみ**: Lumi は Debian で、Cinnamon（X11）とともに開発されています。描画を含むアプリケーション全体を、X11 と Wayland 上の GNOME の両方でテストしています。Windows と macOS には対応していません。
 
 ## 謝辞
 

@@ -2,7 +2,7 @@
 title: "تثبيت Debian"
 type: docs
 translation_provenance: ai-reviewed
-translation_source_sha256: 8bb28847862b62480973378e3cc7d68fd97dd49b9405c0eeeaa6175ae67439fc
+translation_source_sha256: c12f6a8c19258cf7743ecb888536f3e52a045a3112455004726970b24a0a087e
 url: "hub/install-linux/Installing-Debian"
 translation_lock: true
 ---
@@ -11,7 +11,7 @@ translation_lock: true
 
 اختير Debian Stable لأن Lumi يهدف إلى البناء بموثوقية على منصة طويلة الأمد ويمكن التنبؤ بها. يستهدف تطوير GIMP Debian Testing، ما يجعل Debian Stable نظامًا أساسيًا متوافقًا بشكل وثيق.
 
-يُطوَّر Lumi ويُختبَر على Debian مع Cinnamon (X11). تبقى هذه بيئة التطوير والإعداد الذي يتبعه هذا الدليل. يوفّر Cinnamon سير عمل سطح مكتب مألوفاً يشبه Windows، وكان X11 البيئة الأكثر استقراراً لتطوير Lumi. جرى اختبار GNOME على Wayland إلى جانب هذا الإعداد للمظهر ولعرض OpenGL.
+يُطوَّر Lumi ويُختبَر على Debian مع Cinnamon (X11). تبقى هذه بيئة التطوير والإعداد الذي يتبعه هذا الدليل. يوفّر Cinnamon سير عمل سطح مكتب مألوفاً يشبه Windows، وكان X11 البيئة الأكثر استقراراً لتطوير Lumi. يُختبَر التطبيق بأكمله، بما في ذلك العرض، على كلٍّ من X11 وGNOME على Wayland.
 
 إذا كنت قادمًا من Windows، فإن التغيير المفاهيمي الرئيسي هو أن معظم تثبيت البرامج وتكوينها يتم عبر مديري الحزم وأوامر طرفية بسيطة، وليس عبر مثبّتات قابلة للتنزيل.
 

@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 
 Lumi는 공개적으로 개발되는 Linux 전용 래스터 이미지 제작 애플리케이션입니다. 빠르고 효율적으로 동작하며, 설계 결정, 아키텍처 문서, 개발 이력이 공개되어 사용자가 그 진화를 이해할 수 있습니다.
@@ -41,7 +41,7 @@ Lumi는 안료 기반 색상 시스템과 반응형 비파괴 레이어 워크�
 ## 경계
 
 - **집중, 포괄은 아님**: Lumi는 웹 디자인, DTP, GIMP 같은 범용 편집기가 다루려는 모든 틈새를 목표로 하지 않습니다.
-- **Linux 전용**: Lumi는 Debian에서 Cinnamon(X11)과 함께 개발됩니다. Wayland의 GNOME에서는 애플리케이션의 전반적인 모습과 OpenGL 렌더링을 확인했습니다. Windows와 macOS는 지원하지 않습니다.
+- **Linux 전용**: Lumi는 Debian에서 Cinnamon(X11)과 함께 개발되며, 렌더링을 포함한 애플리케이션 전체를 X11과 Wayland의 GNOME 양쪽에서 테스트합니다. Windows와 macOS는 지원하지 않습니다.
 
 ## 감사의 말
 

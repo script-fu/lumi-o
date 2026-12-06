@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ GIMP のコアアーキテクチャ上に構築された Lumi-o は、アーテ�
 
 遅延読み込みにより、Lumi ははるかに少ない RAM で大規模で複雑なプロジェクトを開けます。グループが折りたたまれているとき、Lumi は保存済みの合成画像を読み込み、レイヤー、マスク、ネストされたグループはグループが展開されるまで軽量なプレースホルダーのままです。
 
-Lumi-o は、X11 上の Cinnamon を備えた Debian 13 で開発されています。Wayland 上の GNOME では、アプリケーション全体の見た目と OpenGL による描画を確認しています。Windows から移行する場合は、まず Debian をインストールしてください。[Linux のインストール方法](/hub/install-linux/)をご覧ください。
+Lumi-o は、X11 上の Cinnamon を備えた Debian 13 で開発されています。描画を含むアプリケーション全体を、X11 と Wayland 上の GNOME の両方でテストしています。Windows から移行する場合は、まず Debian をインストールしてください。[Linux のインストール方法](/hub/install-linux/)をご覧ください。
 
 {{< cards >}}
   {{< card link="hub/about/" title="概要" icon="information-circle" >}}

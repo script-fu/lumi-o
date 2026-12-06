@@ -4,7 +4,7 @@ toc: false
 type: docs
 url: ""
 translation_provenance: ai-reviewed
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 translation_lock: true
 ---
 
@@ -20,7 +20,7 @@ Nét cọ có thể nhận kết cấu bề mặt với hạt và độ nhám, k
 
 Tải trì hoãn cho phép Lumi mở các dự án lớn, phức tạp với ít RAM hơn nhiều. Khi một nhóm được thu gọn, Lumi tải ảnh composite đã lưu của nhóm đó, trong khi các lớp, mặt nạ và nhóm lồng nhau vẫn là các placeholder nhẹ cho đến khi được mở rộng.
 
-Lumi-o được phát triển trên Debian 13 với Cinnamon trên X11. GNOME trên Wayland đã được thử cho diện mạo chung của ứng dụng và cho kết xuất OpenGL. Nếu bạn đến từ Windows, cài đặt Debian là bước đầu tiên. Xem [Cách cài đặt Linux](/hub/install-linux/).
+Lumi-o được phát triển trên Debian 13 với Cinnamon trên X11, và toàn bộ ứng dụng, kể cả phần kết xuất, được kiểm thử trên cả X11 lẫn GNOME trên Wayland. Nếu bạn đến từ Windows, cài đặt Debian là bước đầu tiên. Xem [Cách cài đặt Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Giới thiệu" icon="information-circle" >}}

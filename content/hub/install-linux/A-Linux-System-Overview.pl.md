@@ -4,12 +4,12 @@ type: docs
 url: "hub/install-linux/A-Linux-System-Overview"
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: a38745c31470f2662ed8b220af2cc2065e981b8c1435fce2efae41886a2a7996
+translation_source_sha256: 7f5444471f560a519d25add4212329b3f65dc97e0f187d07141698212cb974dd
 ---
 
 Linux to potężny i wszechstronny system operacyjny z ogromną społecznością programistów. W swej istocie składa się z kilku kluczowych komponentów, które współpracują, zapewniając płynną obsługę. Ten przegląd opisuje podstawowe elementy systemu Linux: jądro, dystrybucję, menedżer pakietów, menedżer wyświetlania, środowisko graficzne i serwer wyświetlania (X11 lub Wayland).
 
-Lumi jest rozwijane i testowane na Debianie z Cinnamon (X11). To pozostaje środowiskiem rozwoju. GNOME na Waylandzie zostało sprawdzone obok niego, pod kątem ogólnego wyglądu aplikacji i renderowania OpenGL.
+Lumi jest rozwijane i testowane na Debianie z Cinnamon (X11). To pozostaje środowiskiem rozwoju. Cała aplikacja, łącznie z renderowaniem, jest testowana zarówno na X11, jak i w GNOME na Waylandzie.
 
 **Typowe domyślne ustawienia dystrybucji Linux**
 

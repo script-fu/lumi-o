@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ OpenGL використовується, коли графічне обладн�
 
 ## Cinnamon на X11 і GNOME на Wayland
 
-Lumi розробляється на Debian із Cinnamon і X11. Це й далі середовище розробки. Загальний вигляд програми і це відтворення OpenGL перевірено в GNOME на Wayland. Переміщення полотном там теж плавне.
+Lumi розробляється на Debian із Cinnamon і X11. Це й далі середовище розробки. Як і решту програми, це відтворення OpenGL тестують як на X11, так і в GNOME на Wayland. Переміщення полотном там теж плавне.

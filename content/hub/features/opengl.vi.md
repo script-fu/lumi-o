@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ OpenGL được dùng khi phần cứng đồ họa chạy được và hình v�
 
 ## Cinnamon trên X11 và GNOME trên Wayland
 
-Lumi được phát triển trên Debian với Cinnamon và X11. Đó vẫn là môi trường phát triển. GNOME trên Wayland đã được thử cho diện mạo chung của ứng dụng và cho kết xuất OpenGL này. Việc di chuyển trên canvas ở đó cũng mượt.
+Lumi được phát triển trên Debian với Cinnamon và X11. Đó vẫn là môi trường phát triển. Cũng như phần còn lại của ứng dụng, kết xuất OpenGL này được kiểm thử trên cả X11 lẫn GNOME trên Wayland. Việc di chuyển trên canvas ở đó cũng mượt.

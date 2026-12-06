@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ OpenGL wird verwendet, wenn die Grafikhardware es ausführen kann und das Bild i
 
 ## Cinnamon unter X11 und GNOME unter Wayland
 
-Lumi wird auf Debian mit Cinnamon und X11 entwickelt. Das ist weiterhin die Entwicklungsumgebung. GNOME unter Wayland wurde auf das allgemeine Erscheinungsbild der Anwendung und auf dieses OpenGL-Rendering hin getestet. Auch dort bleibt die Navigation auf der Leinwand flüssig.
+Lumi wird auf Debian mit Cinnamon und X11 entwickelt. Das ist weiterhin die Entwicklungsumgebung. Wie die übrige Anwendung wird dieses OpenGL-Rendering sowohl unter X11 als auch in GNOME unter Wayland getestet. Auch dort bleibt die Navigation auf der Leinwand flüssig.

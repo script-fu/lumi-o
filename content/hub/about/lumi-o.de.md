@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 Lumi ist eine schnelle, effiziente Anwendung ausschließlich für Linux zur Erstellung von Rasterbildern, die offen entwickelt wird. Designentscheidungen, Architekturdokumentation und Entwicklungsgeschichte sind öffentlich, damit Nutzer nachvollziehen können, wie sich die Software weiterentwickelt.
 
@@ -40,7 +40,7 @@ Lumi verbindet ein pigmentbasiertes Farbsystem mit einem reaktionsschnellen, zer
 ## Grenzen
 
 - **Fokussiert, nicht erschöpfend**: Lumi zielt nicht auf Webdesign, Desktop Publishing oder jede Nische ab, die ein breiter Editor wie GIMP abdecken will.
-- **Nur Linux**: Lumi wird auf Debian mit Cinnamon (X11) entwickelt. GNOME unter Wayland wurde auf das allgemeine Erscheinungsbild der Anwendung und auf das OpenGL-Rendering hin getestet. Windows und macOS werden nicht unterstützt.
+- **Nur Linux**: Lumi wird auf Debian mit Cinnamon (X11) entwickelt; die gesamte Anwendung samt Rendering wird sowohl unter X11 als auch in GNOME unter Wayland getestet. Windows und macOS werden nicht unterstützt.
 
 ## Danksagungen
 

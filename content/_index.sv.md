@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ Penseldrag kan ta en yttextur av gräng och tand, även kalligrafiska drag. Ett 
 
 Lat inläsning gör att Lumi kan öppna stora, komplexa projekt med betydligt mindre RAM. När en grupp är ihopfälld laddar Lumi dess sparade sammansatta bild, medan lager, masker och kapslade grupper förblir lätta platshållare tills gruppen fälls ut.
 
-Lumi-o utvecklas på Debian 13 med Cinnamon på X11. GNOME på Wayland har testats för programmets allmänna utseende och för OpenGL-rendering. Om du kommer från Windows är installation av Debian det första steget. Se [Hur man installerar Linux](/hub/install-linux/).
+Lumi-o utvecklas på Debian 13 med Cinnamon på X11, och hela programmet, inklusive renderingen, testas både på X11 och i GNOME på Wayland. Om du kommer från Windows är installation av Debian det första steget. Se [Hur man installerar Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Om Lumi-o" icon="information-circle" >}}

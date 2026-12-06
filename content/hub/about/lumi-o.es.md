@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 Lumi es una aplicación rápida y eficiente, exclusiva de Linux, para crear imágenes raster, desarrollada en abierto. Sus decisiones de diseño, documentación de arquitectura e historial de desarrollo son públicos, para que los usuarios puedan entender cómo evoluciona.
 
@@ -40,7 +40,7 @@ Los [filtros](/hub/features/filters/), incluidos desenfoque bokeh con forma de o
 ## Límites
 
 - **Enfocado, no exhaustivo**: Lumi no apunta al diseño web, la autoedición ni a todos los nichos que un editor amplio como GIMP intenta cubrir.
-- **Solo Linux**: Lumi se desarrolla en Debian con Cinnamon (X11). GNOME en Wayland se ha probado en cuanto al aspecto general de la aplicación y al renderizado OpenGL. Windows y macOS no se admiten.
+- **Solo Linux**: Lumi se desarrolla en Debian con Cinnamon (X11), y toda la aplicación, incluido su renderizado, se prueba tanto en X11 como en GNOME en Wayland. Windows y macOS no se admiten.
 
 ## Agradecimientos
 

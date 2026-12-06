@@ -5,7 +5,7 @@ type: docs
 url: ""
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
@@ -20,7 +20,7 @@ Lumi-o створено для багатошарового растрового
 
 Відкладене завантаження дозволяє Lumi відкривати великі складні проєкти, використовуючи значно менше оперативної пам’яті. Коли групу згортають, Lumi завантажує її збережене складене зображення, а шари, маски та вкладені групи залишаються легкими заглушками, доки їх не розгорнуть.
 
-Lumi-o розробляється на Debian 13 з Cinnamon на X11. Загальний вигляд програми та відтворення OpenGL перевірено в GNOME на Wayland. Якщо ви переходите з Windows, першим кроком буде встановлення Debian. Дивіться [Як встановити Linux](/hub/install-linux/).
+Lumi-o розробляється на Debian 13 з Cinnamon на X11, а всю програму, зокрема відтворення, тестують як на X11, так і в GNOME на Wayland. Якщо ви переходите з Windows, першим кроком буде встановлення Debian. Дивіться [Як встановити Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Про Lumi" icon="information-circle" >}}

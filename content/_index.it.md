@@ -4,7 +4,7 @@ toc: false
 type: docs
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 4f453bf4100140e9a2779d4b9806a0ef8f27e68af8a9b6f680d01a6a5d2f2341
+translation_source_sha256: d3f3d992c6fa4c195706f20193de38716a7f815648262ffbd837c6c65a508763
 ---
 [![gui-01](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
@@ -18,7 +18,7 @@ I tratti del pennello possono prendere una texture di superficie, con la grana e
 
 Il caricamento differito consente a Lumi di aprire progetti grandi e complessi utilizzando molta meno RAM. Quando un gruppo è compresso, Lumi carica l'immagine composita salvata, mentre i suoi livelli, le maschere e i gruppi annidati restano segnaposto leggeri finché il gruppo non viene espanso di nuovo.
 
-Lumi-o è sviluppato su Debian 13 con Cinnamon su X11. GNOME su Wayland è stato provato per l'aspetto generale dell'applicazione e per il rendering OpenGL. Se provieni da Windows, installare Debian è il primo passo. Consulta [Come installare Linux](/hub/install-linux/).
+Lumi-o è sviluppato su Debian 13 con Cinnamon su X11, e l'intera applicazione, rendering compreso, è testata sia su X11 sia su GNOME su Wayland. Se provieni da Windows, installare Debian è il primo passo. Consulta [Come installare Linux](/hub/install-linux/).
 
 {{< cards >}}
   {{< card link="hub/about/" title="Informazioni su Lumi-o" icon="information-circle" >}}

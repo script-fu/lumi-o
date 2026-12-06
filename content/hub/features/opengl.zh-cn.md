@@ -3,7 +3,7 @@ title: "OpenGL"
 type: docs
 url: "hub/features/opengl"
 translation_provenance: ai-reviewed
-translation_source_sha256: af2a57a988eced14801b7c4673253fe79e9a6b6ab4fcf53a075b62d4a9035351
+translation_source_sha256: f2e915ca9dd1afe522e12985a6d6b89eae4612b13cc409a93a2db6ba5081a9b3
 translation_lock: true
 ---
 
@@ -35,4 +35,4 @@ Lumi 可以用 OpenGL 绘制图层堆叠，也可以用同样的方式绘制笔�
 
 ## X11 上的 Cinnamon 与 Wayland 上的 GNOME
 
-Lumi 在 Debian 上、于 Cinnamon 与 X11 中开发。那仍然是开发环境。Wayland 上的 GNOME 已就应用程序的整体外观和这种 OpenGL 渲染做过测试。那里的画布浏览同样顺滑。
+Lumi 在 Debian 上、于 Cinnamon 与 X11 中开发。那仍然是开发环境。与应用程序的其他部分一样，这种 OpenGL 渲染也在 X11 和 Wayland 上的 GNOME 两种环境中测试。那里的画布浏览同样顺滑。

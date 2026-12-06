@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 Lumi est une application rapide et efficace, exclusivement pour Linux, dédiée à la création d'images matricielles. Elle est développée ouvertement : ses choix de conception, sa documentation d'architecture et son historique de développement sont publics, afin que les utilisateurs puissent comprendre comment elle évolue.
 
@@ -40,7 +40,7 @@ Les [filtres](/hub/features/filters/), y compris le flou d'objectif à bokeh fa�
 ## Limites
 
 - **Ciblé, pas exhaustif** : Lumi ne vise ni la conception web, ni la publication assistée par ordinateur, ni toutes les niches qu'un éditeur généraliste comme GIMP cherche à couvrir.
-- **Linux uniquement** : Lumi est développé sur Debian avec Cinnamon (X11). GNOME sur Wayland a été testé pour l'apparence générale de l'application et pour le rendu OpenGL. Windows et macOS ne sont pas pris en charge.
+- **Linux uniquement** : Lumi est développé sur Debian avec Cinnamon (X11), et l'application entière, rendu compris, est testée aussi bien sous X11 que sous GNOME sur Wayland. Windows et macOS ne sont pas pris en charge.
 
 ## Remerciements
 

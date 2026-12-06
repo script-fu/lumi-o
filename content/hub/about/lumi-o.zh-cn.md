@@ -5,7 +5,7 @@ url: "hub/about/lumi-o"
 weight: 1
 translation_provenance: ai-reviewed
 translation_lock: true
-translation_source_sha256: 060cd1cd6261e7278b4bc6e6c7330a374ecb20b5368faedde03a6e15da424d12
+translation_source_sha256: 6b6c8d4f670c56ff24437dc1452bfed20e0b19bc82b91f99d180bc306f6ac94a
 ---
 
 Lumi 是一款快速、高效的 Linux 专用光栅图像创作应用，以开源方式开发。设计决策、架构文档与开发历程均公开可见，方便用户了解它的演进方向。
@@ -41,7 +41,7 @@ Lumi 将基于颜料的色彩系统与响应灵敏、非破坏性、以图层为
 ## 边界
 
 - **专注，而非面面俱到**：Lumi 不面向网页设计、桌面出版，也不试图覆盖 GIMP 等通用编辑器所涉足的每一个细分领域。
-- **仅支持 Linux**：Lumi 在 Debian 上、于 Cinnamon（X11）中开发。Wayland 上的 GNOME 已就应用程序的整体外观和 OpenGL 渲染做过测试。不支持 Windows 或 macOS。
+- **仅支持 Linux**：Lumi 在 Debian 上、于 Cinnamon（X11）中开发；包括渲染在内的整个应用程序，都在 X11 和 Wayland 上的 GNOME 两种环境中测试。不支持 Windows 或 macOS。
 
 ## 致谢
 
