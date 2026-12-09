@@ -64,6 +64,20 @@ def default_lumi_root() -> Path:
     return Path("/home/mark/code/lumi-dev/build/lumi")
 
 
+GLOSSARY_ROOT_ENV = "LUMI_GUI_GLOSSARY_ROOT"
+GLOSSARY_SUBPATH = Path("docs") / "gui_audit" / "canonical" / "translation-glossary.yaml"
+
+
+def glossary_root(arg: str | None) -> Path:
+    value = arg or os.environ.get(GLOSSARY_ROOT_ENV)
+    if not value:
+        raise SystemExit(
+            f"Pass --gui-glossary-root DIR or set {GLOSSARY_ROOT_ENV}=DIR: "
+            f"the folder holding {GLOSSARY_SUBPATH.as_posix()}"
+        )
+    return Path(value).expanduser().resolve()
+
+
 def site_to_lumi(site_lang: str) -> str:
     return SITE_TO_LUMI.get(site_lang, site_lang)
 
@@ -132,8 +146,8 @@ def load_glossary_entries(glossary_path: Path) -> dict[str, dict[str, str]]:
     return entries
 
 
-def build_glossary(lumi_root: Path) -> dict:
-    glossary_yaml = lumi_root / "docs" / "gui_audit" / "canonical" / "translation-glossary.yaml"
+def build_glossary(lumi_root: Path, gui_glossary_root: Path) -> dict:
+    glossary_yaml = gui_glossary_root / GLOSSARY_SUBPATH
     po_dir = lumi_root / "po"
     if not glossary_yaml.is_file():
         raise SystemExit(f"Missing Lumi glossary: {glossary_yaml}")
@@ -176,10 +190,12 @@ def build_glossary(lumi_root: Path) -> dict:
 def cmd_build(args: argparse.Namespace) -> int:
     site_root = Path(args.site_root).resolve()
     lumi_root = Path(args.lumi_root).resolve() if args.lumi_root else default_lumi_root()
-    payload = build_glossary(lumi_root)
+    gui_glossary_root = glossary_root(args.gui_glossary_root)
+    payload = build_glossary(lumi_root, gui_glossary_root)
     out_path = site_root / "scripts" / "app_ui_glossary.json"
     out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[build] lumi_root: {lumi_root}")
+    print(f"[build] gui_glossary_root: {gui_glossary_root}")
     print(f"[build] entries: {payload['entry_count']}")
     print(f"[build] wrote: {out_path}")
     return 0
@@ -233,7 +249,11 @@ def cmd_list(args: argparse.Namespace) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--site-root", default=".", help="Website repository root")
-    parser.add_argument("--lumi-root", help="Lumi source tree (default: LUMI_ROOT or sibling path)")
+    parser.add_argument("--lumi-root", help="Lumi source tree, for the po catalogues (default: LUMI_ROOT or sibling path)")
+    parser.add_argument(
+        "--gui-glossary-root",
+        help=f"Folder holding {GLOSSARY_SUBPATH.as_posix()} (default: {GLOSSARY_ROOT_ENV}; required for build)",
+    )
 
     sub = parser.add_subparsers(dest="command", required=True)
     sub.add_parser("build", help="Refresh scripts/app_ui_glossary.json from Lumi")

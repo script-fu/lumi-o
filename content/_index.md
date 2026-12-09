@@ -7,7 +7,7 @@ url: ""
 
 [![Lumi's main window](/images/screens/gui-00.jpg)](/images/screens/gui-01.jpg)
 
-Lumi-o is designed for layered raster painting. It reads a pen tablet's pressure and tilt, and its pad buttons and rings.
+Lumi-o is designed for layered raster painting, deliberately lean and stable. Wacom tablet support has been tested extensively to deliver the smooth, responsive input professional illustration requires.
 
 Lumi’s palette-driven color system mixes real-world pigment profiles spectrally. Build palettes around visualized color relationships, control tonal value, and organize colors as named entries. The Palette Map and Mixer help keep color decisions coherent across a painting or project.
 

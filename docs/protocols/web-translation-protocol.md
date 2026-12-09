@@ -116,10 +116,10 @@ feature names. These short, prominent strings need an idiomatic target-language
 equivalent, not necessarily the closest dictionary translation.
 
 For Lumi interface and tool terms, cross-check the app gettext catalogues and
-the canonical GUI glossary before choosing wording. See Lumi's
-[`translation-system.md`](https://gitlab.gnome.org/pixelmixer/lumi-dev/-/blob/main/docs/protocols/translation-system.md)
-for the full app workflow; the website should follow the same terminology
-authority.
+the canonical GUI glossary before choosing wording. Lumi's
+`docs/protocols/translation-system.md`, kept with the GUI glossary outside the
+Lumi repository, describes the full app workflow;
+the website should follow the same terminology authority.
 
 **Terminology hierarchy** (highest priority first):
 
@@ -134,22 +134,25 @@ authority.
 **Quick lookup** (after syncing the local glossary cache):
 
 ```bash
-python3 scripts/app_ui_glossary.py --lumi-root /path/to/lumi build
+python3 scripts/app_ui_glossary.py --lumi-root /path/to/lumi --gui-glossary-root /path/to/glossary-folder build
 python3 scripts/app_ui_glossary.py lookup --lang id Layer Brush
 python3 scripts/app_ui_glossary.py list --lang uk
 ```
 
-`build` reads Lumi's `docs/gui_audit/canonical/translation-glossary.yaml` and
-common `po/*.po` msgids, then writes `scripts/app_ui_glossary.json`. Set
-`LUMI_ROOT` or pass `--lumi-root` when the Lumi tree is not at the default
-path. Re-run `build` after Lumi runs `build-glossary` or other translation
-updates that change preferred terms.
+`build` reads `docs/gui_audit/canonical/translation-glossary.yaml` from the
+GUI glossary's folder and common `po/*.po` msgids from the Lumi tree, then writes
+`scripts/app_ui_glossary.json`. Set `LUMI_ROOT` or pass `--lumi-root` when the
+Lumi tree is not at the default path. The GUI glossary's folder has no default:
+pass `--gui-glossary-root` or set `LUMI_GUI_GLOSSARY_ROOT` to it, or `build`
+stops and says so. That folder is not public; ask Lumi's maintainer for its
+location on your machine. Re-run `build` after Lumi runs
+`build-glossary` or other translation updates that change preferred terms.
 
-**Direct source files** in the Lumi repository:
+**Direct source files:**
 
-- `docs/gui_audit/canonical/translation-glossary.yaml` — audited preferred
-  translations for controlled GUI terms (primary reference)
-- `po/<lang>.po` — main application UI
+- `docs/gui_audit/canonical/translation-glossary.yaml` in the GUI glossary's folder —
+  audited preferred translations for controlled GUI terms (primary reference)
+- In the Lumi repository, `po/<lang>.po` — main application UI
 - Other domains when relevant: `po-gegl/`, `po-plug-ins/`, `po-scheme/`,
   `plug-ins/lumi/po/` (see *Active domains* in `translation-system.md`)
 
